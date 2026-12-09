@@ -1,30 +1,28 @@
-# 👋 Hi, I'm Daniel!
+# 👋 Hi, I'm Daniel Salazar!
 
-💻 Frontend Developer passionate about building useful and accessible websites.
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=75CFFF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Python+Enthusiast;Always+Learning+New+Things](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&duration=3000\&pause=1000\&color=75CFFF\&center=true\&vCenter=true\&width=600\&lines=Frontend+Developer;Python+Enthusiast;Always+Learning+New+Things)" alt="Typing SVG" /> \</p>
 
-I'm currently learning and improving my programming skills, exploring web development and Python.
+\<p align="center">   💻 Frontend Developer passionate about building useful and accessible websites.   \<br>   🚀 Learning, building and improving my programming skills. \</p>
 
 ---
 
 ## 🛠️ Skills & Technologies
 
 ### 💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,js&theme=dark](https://skillicons.dev/icons?i=python,js\&theme=dark)" alt="Python and JavaScript"/> \</p>
 
 ### 🌐 Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Vanilla JavaScript](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js&theme=dark](https://skillicons.dev/icons?i=html,css,js\&theme=dark)" alt="HTML CSS JavaScript"/> \</p>
 
 ### ⚙️ Backend Development
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=django&theme=dark](https://skillicons.dev/icons?i=django\&theme=dark)" alt="Django"/> \</p>
 
 ### 🔧 Tools & Environment
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux\&theme=dark)" alt="Git GitHub VS Code Linux"/> \</p>
 
 ---
 
@@ -33,20 +31,55 @@ I'm currently learning and improving my programming skills, exploring web develo
 - Object-Oriented Programming (OOP)
 - Python and Django
 - Frontend Development
-- Web Accessibility
 - Responsive Web Design
+- Web Accessibility
 
 ---
 
 ## 🚀 Projects
 
-- 🧮 **Python Calculator** – A calculator developed with Python.
-- 🌐 **Personal Portfolio** – My personal portfolio built with HTML, CSS and Vanilla JavaScript.
-- 🧾 **Don Juan – Billing System** – A console-based billing system developed with Python and Object-Oriented Programming.
-- 🎵 **Music Classes Web Application** – A web application currently in development, designed to support music classes and their learning process.
+### 🧮 Python Calculator
+
+A calculator developed using Python.
+
+### 🌐 Personal Portfolio
+
+My personal portfolio built with HTML, CSS and Vanilla JavaScript.
+
+### 🧾 Don Juan – Billing System
+
+A console-based billing system developed with Python and Object-Oriented Programming.
+
+### 🎵 Music Classes Web Application
+
+A web application currently in development, designed to support music classes and the learning process.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=godan-dev&show_icons=true&theme=tokyonight&hide_border=true&title_color=75CFFF&icon_color=7831FC](https://github-readme-stats.vercel.app/api?username=godan-dev\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=75CFFF\&icon_color=7831FC)" alt="GitHub Stats"/>   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=godan-dev&layout=compact&theme=tokyonight&hide_border=true&title_color=75CFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=godan-dev\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=75CFFF)" alt="Top Languages"/> \</p>
+
+---
+
+## 🐍 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
+\</p>
 
 ---
 
 ## 📫 Connect with me
 
-- GitHub: [@godan-dev](https://github.com/godan-dev)
+\<p align="center">
+&#x20; \<a href="[https://github.com/godan-dev](https://github.com/godan-dev)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=7831FC&center=true&vCenter=true&width=450&lines=Building+ideas+into+reality.;Keep+learning.+Keep+creating](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=16\&duration=3000\&pause=1000\&color=7831FC\&center=true\&vCenter=true\&width=450\&lines=Building+ideas+into+reality.;Keep+learning.+Keep+creating)." alt="Animated footer"/>
+\</p>
